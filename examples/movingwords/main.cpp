@@ -10,8 +10,8 @@ BayIndicator display2 = BayIndicator(D9, D8, D10);
 
 #define MAX_PIXELS_WIDTH 192
 // remove two 24w panels
-#define LEFT 24
-#define RIGHT 168
+#define LEFT 48
+#define RIGHT 192
 #define TOP_TEXT "Hackspace"
 #define BOTTOM_TEXT "Sheffield"
 
